@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SHIVNODE
+
+SHIVNODE is an AI-driven data automation platform that transforms raw data into actionable intelligence. Automate pipelines, unify sources, and unlock real-time insights with next-generation AI — no code required.
+
+## Features
+
+- **Automated Pipelines**: Build, schedule, and monitor ETL pipelines with zero manual intervention. AI adapts to schema changes on the fly.
+- **Real-Time Analytics**: Stream data into live dashboards. Detect anomalies, surface trends, and trigger alerts — all in milliseconds.
+- **Universal Connectors**: Connect 200+ data sources out of the box. Databases, APIs, SaaS platforms, and flat files — unified in one place.
+- **Smart Orchestration**: Dependency-aware scheduling with intelligent retry logic. Your pipelines self-heal before you even notice.
+- **Predictive Insights**: Built-in ML models that forecast trends, detect outliers, and recommend optimizations — trained on your data.
+- **Data Governance**: End-to-end lineage tracking, role-based access control, and compliance-ready audit trails.
+
+## Tech Stack
+
+- **Framework**: Next.js (React)
+- **Styling**: Tailwind CSS
+- **Animations**: Web Animations API (WAAPI)
+- **Deployment**: Vercel
 
 ## Getting Started
 
-First, run the development server:
+First, install the dependencies:
+
+```bash
+npm install
+```
+
+Then, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Building for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To build the application for production, run:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+This will generate an optimized production build in the `.next` directory. You can start the production server with:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Copyright © 2026 SHIVNODE. All rights reserved.
